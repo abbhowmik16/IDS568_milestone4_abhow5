@@ -1,0 +1,13 @@
+data:
+  rows: 10000000
+  seed: 42
+  chunks: 20
+  output_dir: data_10m
+
+pipeline:
+  input_dir: data_10m
+  output_dir: out_local4
+  master: "local[4]"
+  shuffle_partitions: 16
+  output_partitions: 16
+  metrics_file: outputs/metrics_local4.json

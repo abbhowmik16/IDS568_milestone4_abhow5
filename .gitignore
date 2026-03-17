@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local Spark temp
+spark-temp/
+
+# Generated data
+data/
+data_10m/
+test_data/
+
+# Generated parquet outputs
+out_local1/
+out_local4/
+out_p8/
+out_p16/
+out_p32/
+test_output/
+
+# Spark/Hadoop temp artifacts
+*.crc
+_SUCCESS
+
+# VS Code / OS files
+.vscode/
+.DS_Store
+Thumbs.db

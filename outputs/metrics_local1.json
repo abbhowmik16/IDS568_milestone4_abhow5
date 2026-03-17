@@ -1,0 +1,10 @@
+{
+  "master": "local[1]",
+  "shuffle_partitions": 4,
+  "output_partitions": 4,
+  "input_rows": 10000000,
+  "output_rows": 10000000,
+  "input_partitions": 3,
+  "runtime_sec": 181.16,
+  "peak_memory_gb_driver": 0.084
+}
